@@ -1,0 +1,340 @@
+[
+{
+  "model": "content.sitesettings",
+  "pk": 1,
+  "fields": {
+    "site_name": "Spires",
+    "logo": "",
+    "favicon": "",
+    "phone": "+49 631 20561-100",
+    "email": "info@brawosystems.com",
+    "address": "Hamburg, Germany",
+    "google_url": "",
+    "telegram_url": "",
+    "whatsapp_url": "",
+    "copyright_text": "© 2026 Spires",
+    "hero_title": "A revolutionary technology for sanitation of sewage systems that changes the rules of the game!",
+    "hero_subtitle": "Gain an advantage over your competitors with SP!RES!",
+    "hero_button_text": "Contact us",
+    "hero_button_link": "/contacts",
+    "hero_image": "",
+    "tech_block_title": "Technology",
+    "tech_block_description": "Our technology allows the repair of pipes with diameters DN100, DN125 and DN150 at a considerable distance of tens of meters from the point of entry into the main pipeline, even in hard-to-reach places.",
+    "tech_block_video_url": "",
+    "tech_block_button_text": "More detailed",
+    "tech_block_image": "",
+    "about_title": "SP!RES company",
+    "about_text": "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
+    "about_image": "",
+    "solutions_promo_text": "",
+    "solutions_page_title": "Solutions for all types of rehabilitation tasks",
+    "contacts_address": "Hamburg, Germany",
+    "contacts_phone": "+49 631 20561-100",
+    "contacts_email": "info@brawosystems.com",
+    "contacts_working_hours": "Mon-Fri: 9:00 - 18:00",
+    "map_embed_url": "",
+    "meta_title": "",
+    "meta_description": "",
+    "under_construction_heading": "Creating the Future",
+    "under_construction_text": "Our site is undergoing renovations! We are preparing a new version. Do not forget to check back soon!",
+    "uc_contact_name": "Alex Lisnik",
+    "uc_contact_role": "Technical Director",
+    "uc_contact_phone_1": "+49 176 876 80 37",
+    "uc_contact_phone_2": "+971 58 546 36 91",
+    "uc_contact_email_1": "info@spire-s.com",
+    "uc_contact_email_2": "a.lisnik@spire-s.com",
+    "feedback_modal_title": "Any other questions?",
+    "feedback_modal_text": "Fill out the form, and our specialist will answer any questions about the SP!RES technology, the cost of the equipment, or the terms of cooperation.",
+    "feedback_modal_image": "",
+    "not_found_title": "404",
+    "not_found_text": "This page may have been deleted, its address has changed, or it is temporarily unavailable.",
+    "not_found_button_text": "Contact us",
+    "not_found_back_text": "Go back to the main page",
+    "developed_by_text": "Developed by",
+    "footer_processing_text": "Processing of personal data",
+    "footer_agreement_text": "User agreement",
+    "footer_privacy_text": "Privacy policy",
+    "differences_hero_title": "SP!RES: A technology that has no analogues in the world",
+    "differences_hero_text": "We do not just repair pipes — we have created a new standard for sanitation of sewage systems."
+  }
+},
+{
+  "model": "content.advantage",
+  "pk": 1,
+  "fields": {
+    "title": "Long service life with a guarantee",
+    "title_en": null,
+    "title_ru": "Long service life with a guarantee",
+    "title_de": null,
+    "description": "We use the most modern materials and patented technologies. We guarantee the result",
+    "description_en": null,
+    "description_ru": "We use the most modern materials and patented technologies. We guarantee the result",
+    "description_de": null,
+    "order": 1,
+    "is_published": true
+  }
+},
+{
+  "model": "content.advantage",
+  "pk": 2,
+  "fields": {
+    "title": "Compliance with European ESG standards",
+    "title_en": null,
+    "title_ru": "Compliance with European ESG standards",
+    "title_de": null,
+    "description": "No harm to the soil, green areas and urban environment",
+    "description_en": null,
+    "description_ru": "No harm to the soil, green areas and urban environment",
+    "description_de": null,
+    "order": 2,
+    "is_published": true
+  }
+},
+{
+  "model": "content.advantage",
+  "pk": 3,
+  "fields": {
+    "title": "Customer interest",
+    "title_en": null,
+    "title_ru": "Customer interest",
+    "title_de": null,
+    "description": "Municipalities, city utilities, etc",
+    "description_en": null,
+    "description_ru": "Municipalities, city utilities, etc",
+    "description_de": null,
+    "order": 3,
+    "is_published": true
+  }
+},
+{
+  "model": "content.advantage",
+  "pk": 4,
+  "fields": {
+    "title": "Guaranteed payback",
+    "title_en": null,
+    "title_ru": "Guaranteed payback",
+    "title_de": null,
+    "description": "The investment repayment period is no more than 6 months",
+    "description_en": null,
+    "description_ru": "The investment repayment period is no more than 6 months",
+    "description_de": null,
+    "order": 4,
+    "is_published": true
+  }
+},
+{
+  "model": "content.advantage",
+  "pk": 5,
+  "fields": {
+    "title": "Proven effectiveness",
+    "title_en": null,
+    "title_ru": "Proven effectiveness",
+    "title_de": null,
+    "description": "More than 3,000 meters of pipes were restored in 2021-2025 alone",
+    "description_en": null,
+    "description_ru": "More than 3,000 meters of pipes were restored in 2021-2025 alone",
+    "description_de": null,
+    "order": 5,
+    "is_published": true
+  }
+},
+{
+  "model": "content.advantage",
+  "pk": 6,
+  "fields": {
+    "title": "A patented and certified system",
+    "title_en": null,
+    "title_ru": "A patented and certified system",
+    "title_de": null,
+    "description": "There are no analogues in the world. It works in any conditions and at any time of the year",
+    "description_en": null,
+    "description_ru": "There are no analogues in the world. It works in any conditions and at any time of the year",
+    "description_de": null,
+    "order": 6,
+    "is_published": true
+  }
+},
+{
+  "model": "content.companystat",
+  "pk": 1,
+  "fields": {
+    "value": "> 3,000 meters",
+    "value_en": null,
+    "value_ru": "> 3,000 meters",
+    "value_de": null,
+    "label": "The pipes were repaired using SP!RES only in 2021-2025.",
+    "label_en": null,
+    "label_ru": "The pipes were repaired using SP!RES only in 2021-2025.",
+    "label_de": null,
+    "order": 1
+  }
+},
+{
+  "model": "content.companystat",
+  "pk": 2,
+  "fields": {
+    "value": "10 years",
+    "value_en": null,
+    "value_ru": "10 years",
+    "value_de": null,
+    "label": "Lorem Ipsum is simply dummy text of the printing and typesetting industry",
+    "label_en": null,
+    "label_ru": "Lorem Ipsum is simply dummy text of the printing and typesetting industry",
+    "label_de": null,
+    "order": 2
+  }
+},
+{
+  "model": "content.companystat",
+  "pk": 3,
+  "fields": {
+    "value": "> 167",
+    "value_en": null,
+    "value_ru": "> 167",
+    "value_de": null,
+    "label": "Lorem Ipsum is simply dummy text of the printing and typesetting industry",
+    "label_en": null,
+    "label_ru": "Lorem Ipsum is simply dummy text of the printing and typesetting industry",
+    "label_de": null,
+    "order": 3
+  }
+},
+{
+  "model": "content.companystat",
+  "pk": 4,
+  "fields": {
+    "value": "> 650",
+    "value_en": null,
+    "value_ru": "> 650",
+    "value_de": null,
+    "label": "Lorem Ipsum is simply dummy text of the printing and typesetting industry",
+    "label_en": null,
+    "label_ru": "Lorem Ipsum is simply dummy text of the printing and typesetting industry",
+    "label_de": null,
+    "order": 4
+  }
+},
+{
+  "model": "content.technology",
+  "pk": 1,
+  "fields": {
+    "title": "Pipe Inversion Technology",
+    "title_en": null,
+    "title_ru": "Pipe Inversion Technology",
+    "title_de": null,
+    "short_description": "The system of remote restoration of sewage systems",
+    "short_description_en": null,
+    "short_description_ru": "The system of remote restoration of sewage systems",
+    "short_description_de": null,
+    "description": "Our technology allows the repair of pipes with diameters of DN100, DN125 and DN150 at a considerable distance of tens of meters from the point of entry into the main pipeline, even in hard-to-reach places.",
+    "description_en": null,
+    "description_ru": "Our technology allows the repair of pipes with diameters of DN100, DN125 and DN150 at a considerable distance of tens of meters from the point of entry into the main pipeline, even in hard-to-reach places.",
+    "description_de": null,
+    "benefits": "without excavation\nwithout large financial investments\nwithout restoration of landscaping\nwithout access to private property",
+    "benefits_en": null,
+    "benefits_ru": "without excavation\nwithout large financial investments\nwithout restoration of landscaping\nwithout access to private property",
+    "benefits_de": null,
+    "image": "",
+    "image_2": "",
+    "image_3": "",
+    "video_url": "",
+    "video_url_2": "",
+    "video_url_3": "",
+    "stages_image": "",
+    "order": 1,
+    "is_published": true
+  }
+},
+{
+  "model": "content.technologystep",
+  "pk": 1,
+  "fields": {
+    "technology": 1,
+    "title": "Inspection and Assessment",
+    "title_en": null,
+    "title_ru": "Inspection and Assessment",
+    "title_de": null,
+    "description": "CCTV inspection of the pipeline to assess damage and determine repair parameters",
+    "description_en": null,
+    "description_ru": "CCTV inspection of the pipeline to assess damage and determine repair parameters",
+    "description_de": null,
+    "order": 1
+  }
+},
+{
+  "model": "content.technologystep",
+  "pk": 2,
+  "fields": {
+    "technology": 1,
+    "title": "Preparation",
+    "title_en": null,
+    "title_ru": "Preparation",
+    "title_de": null,
+    "description": "Cleaning the pipeline and preparing the liner impregnated with resin",
+    "description_en": null,
+    "description_ru": "Cleaning the pipeline and preparing the liner impregnated with resin",
+    "description_de": null,
+    "order": 2
+  }
+},
+{
+  "model": "content.technologystep",
+  "pk": 3,
+  "fields": {
+    "technology": 1,
+    "title": "Inversion",
+    "title_en": null,
+    "title_ru": "Inversion",
+    "title_de": null,
+    "description": "The liner is inverted under air pressure into the damaged pipe section",
+    "description_en": null,
+    "description_ru": "The liner is inverted under air pressure into the damaged pipe section",
+    "description_de": null,
+    "order": 3
+  }
+},
+{
+  "model": "content.technologystep",
+  "pk": 4,
+  "fields": {
+    "technology": 1,
+    "title": "Curing",
+    "title_en": null,
+    "title_ru": "Curing",
+    "title_de": null,
+    "description": "Hot water or steam cures the resin, forming a new pipe within the old one",
+    "description_en": null,
+    "description_ru": "Hot water or steam cures the resin, forming a new pipe within the old one",
+    "description_de": null,
+    "order": 4
+  }
+},
+{
+  "model": "content.technologystep",
+  "pk": 5,
+  "fields": {
+    "technology": 1,
+    "title": "Final Inspection",
+    "title_en": null,
+    "title_ru": "Final Inspection",
+    "title_de": null,
+    "description": "CCTV inspection confirms the quality of the newly formed pipe",
+    "description_en": null,
+    "description_ru": "CCTV inspection confirms the quality of the newly formed pipe",
+    "description_de": null,
+    "order": 5
+  }
+},
+{
+  "model": "content.operatingcondition",
+  "pk": 1,
+  "fields": {
+    "title": "Temperature Range",
+    "title_en": null,
+    "title_ru": "Temperature Range",
+    "title_de": null,
+    "description": "Operating temperature from -20°C to +50°C",
+    "description_en": null,
+    "description_ru": "Operating temperature from -20°C to +50°C",
+    "description_de": null,
+    "icon": 

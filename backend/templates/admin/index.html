@@ -1,0 +1,58 @@
+{% extends "admin/base_site.html" %}
+{% load i18n static jazzmin admin_groups %}
+{% get_jazzmin_ui_tweaks as jazzmin_ui %}
+{% get_side_menu using="app_list" as dashboard_list %}
+
+{% block bodyclass %}{{ block.super }} dashboard{% endblock %}
+
+{% block content_title %}{% trans 'Dashboard' %}{% endblock %}
+
+{% block breadcrumbs %}
+    <ol class="breadcrumb">
+        <li class="breadcrumb-item"><a href="{% url 'admin:index' %}">{% trans 'Home' %}</a></li>
+        <li class="breadcrumb-item">{% trans 'Dashboard' %}</li>
+    </ol>
+{% endblock %}
+
+{% block content %}
+    {% admin_groups as groups %}
+    <div class="row">
+        {% for group in groups %}
+            <div class="col-lg-4 col-md-6 col-sm-12 mb-3">
+                <div class="card card-primary card-outline">
+                    <div class="card-header">
+                        <h5 class="card-title">
+                            <i class="{{ group.icon }} mr-2"></i>
+                            {{ group.name }}
+                        </h5>
+                    </div>
+                    <div class="card-body p-0">
+                        <table class="table table-sm table-hover mb-0">
+                            <tbody>
+                                {% for model in group.models %}
+                                    <tr>
+                                        <td class="pl-3">
+                                            {% if model.url %}
+                                                <a href="{{ model.url }}" style="color: #000508; font-weight: 500;">{{ model.name }}</a>
+                                            {% else %}
+                                                {{ model.name }}
+                                            {% endif %}
+                                        </td>
+                                        <td class="text-right pr-2" style="width: 100px;">
+                                            {% if model.add_url %}
+                                                <a href="{{ model.add_url }}" class="btn btn-xs btn-outline-primary mr-1" style="border-radius: 6px;">{% trans 'Add' %}</a>
+                                            {% endif %}
+                                            {% if model.url and not model.view_only %}
+                                                <a href="{{ model.url }}" class="btn btn-xs btn-outline-secondary" style="border-radius: 6px;">{% trans 'Change' %}</a>
+                                            {% endif %}
+                                        </td>
+                                    </tr>
+                                {% endfor %}
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        {% endfor %}
+    </div>
+{% endblock %}

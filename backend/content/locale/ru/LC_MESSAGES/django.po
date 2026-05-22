@@ -1,0 +1,656 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Spires Admin\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+# ─── General ───
+msgid "Home"
+msgstr "Главная"
+
+msgid "Site"
+msgstr "Сайт"
+
+msgid "API"
+msgstr "API"
+
+msgid "Media"
+msgstr "Медиа"
+
+msgid "Welcome to Spires admin panel"
+msgstr "Добро пожаловать в панель управления Spires"
+
+# ─── Site Settings ───
+msgid "Site settings"
+msgstr "Настройки сайта"
+
+msgid "site name"
+msgstr "название сайта"
+
+msgid "logo"
+msgstr "логотип"
+
+msgid "favicon"
+msgstr "фавикон"
+
+msgid "phone"
+msgstr "телефон"
+
+msgid "email"
+msgstr "email"
+
+msgid "address"
+msgstr "адрес"
+
+msgid "google url"
+msgstr "Google URL"
+
+msgid "telegram url"
+msgstr "Telegram URL"
+
+msgid "whatsapp url"
+msgstr "WhatsApp URL"
+
+msgid "copyright text"
+msgstr "текст копирайта"
+
+msgid "hero title"
+msgstr "заголовок Hero"
+
+msgid "hero subtitle"
+msgstr "подзаголовок Hero"
+
+msgid "hero button text"
+msgstr "текст кнопки Hero"
+
+msgid "hero button link"
+msgstr "ссылка кнопки Hero"
+
+msgid "hero image"
+msgstr "изображение Hero"
+
+msgid "tech block title"
+msgstr "заголовок блока Технологии"
+
+msgid "tech block description"
+msgstr "описание блока Технологии"
+
+msgid "tech block video url"
+msgstr "видео URL блока Технологии"
+
+msgid "tech block button text"
+msgstr "текст кнопки блока Технологии"
+
+msgid "tech block image"
+msgstr "изображение блока Технологии"
+
+msgid "about title"
+msgstr "заголовок О компании"
+
+msgid "about text"
+msgstr "текст О компании"
+
+msgid "about image"
+msgstr "изображение О компании"
+
+msgid "solutions promo text"
+msgstr "рекламный текст Решений"
+
+msgid "solutions page title"
+msgstr "заголовок страницы Решений"
+
+msgid "contacts address"
+msgstr "адрес для контактов"
+
+msgid "contacts phone"
+msgstr "телефон для контактов"
+
+msgid "contacts email"
+msgstr "email для контактов"
+
+msgid "contacts working hours"
+msgstr "часы работы"
+
+msgid "map embed url"
+msgstr "URL карты (embed)"
+
+msgid "meta title"
+msgstr "Meta Title"
+
+msgid "meta description"
+msgstr "Meta Description"
+
+msgid "under construction heading"
+msgstr "заголовок страницы-заглушки"
+
+msgid "under construction text"
+msgstr "текст страницы-заглушки"
+
+msgid "u/c contact name"
+msgstr "имя контакта (заглушка)"
+
+msgid "u/c contact role"
+msgstr "должность контакта (заглушка)"
+
+msgid "u/c contact phone 1"
+msgstr "телефон 1 (заглушка)"
+
+msgid "u/c contact phone 2"
+msgstr "телефон 2 (заглушка)"
+
+msgid "u/c contact email 1"
+msgstr "email 1 (заглушка)"
+
+msgid "u/c contact email 2"
+msgstr "email 2 (заглушка)"
+
+msgid "feedback modal title"
+msgstr "заголовок модального окна"
+
+msgid "feedback modal text"
+msgstr "текст модального окна"
+
+msgid "feedback modal image"
+msgstr "изображение модального окна"
+
+msgid "404 page title"
+msgstr "заголовок страницы 404"
+
+msgid "404 page text"
+msgstr "текст страницы 404"
+
+msgid "404 button text"
+msgstr "текст кнопки 404"
+
+msgid "404 back text"
+msgstr "текст кнопки Назад"
+
+msgid "developed by text"
+msgstr "текст Разработано"
+
+msgid "footer processing text"
+msgstr "текст Обработка данных"
+
+msgid "footer agreement text"
+msgstr "текст Соглашение"
+
+msgid "footer privacy text"
+msgstr "текст Приватность"
+
+msgid "differences hero title"
+msgstr "заголовок Hero Отличий"
+
+msgid "differences hero text"
+msgstr "текст Hero Отличий"
+
+# ─── Site Content ───
+msgid "Site content"
+msgstr "Контент сайта"
+
+msgid "Site contents"
+msgstr "Контенты сайта"
+
+msgid "key"
+msgstr "ключ"
+
+msgid "title"
+msgstr "заголовок"
+
+msgid "content"
+msgstr "содержание"
+
+msgid "image"
+msgstr "изображение"
+
+msgid "updated at"
+msgstr "обновлено"
+
+# ─── Advantage ───
+msgid "Advantage"
+msgstr "Преимущество"
+
+msgid "Advantages"
+msgstr "Преимущества"
+
+msgid "description"
+msgstr "описание"
+
+msgid "order"
+msgstr "порядок"
+
+msgid "is published"
+msgstr "опубликовано"
+
+# ─── CompanyStat ───
+msgid "Company stat"
+msgstr "Статистика компании"
+
+msgid "Company stats"
+msgstr "Статистики компании"
+
+msgid "value"
+msgstr "значение"
+
+msgid "label"
+msgstr "подпись"
+
+msgid "e.g. > 3,000 meters"
+msgstr "например > 3 000 метров"
+
+# ─── Technology ───
+msgid "Technology"
+msgstr "Технология"
+
+msgid "Technologies"
+msgstr "Технологии"
+
+msgid "short description"
+msgstr "краткое описание"
+
+msgid "benefits"
+msgstr "преимущества"
+
+msgid "One benefit per line"
+msgstr "По одному преимуществу на строку"
+
+msgid "video url"
+msgstr "URL видео"
+
+msgid "image 2"
+msgstr "изображение 2"
+
+msgid "image 3"
+msgstr "изображение 3"
+
+msgid "video url 2"
+msgstr "URL видео 2"
+
+msgid "video url 3"
+msgstr "URL видео 3"
+
+msgid "stages image"
+msgstr "изображение этапов"
+
+# ─── TechnologyStep ───
+msgid "Technology step"
+msgstr "Этап технологии"
+
+msgid "Technology steps"
+msgstr "Этапы технологии"
+
+msgid "technology"
+msgstr "технология"
+
+# ─── OperatingCondition ───
+msgid "Operating condition"
+msgstr "Условие эксплуатации"
+
+msgid "Operating conditions"
+msgstr "Условия эксплуатации"
+
+msgid "icon"
+msgstr "иконка"
+
+msgid "Emoji or class name"
+msgstr "Emoji или имя класса"
+
+# ─── Compatibility ───
+msgid "Compatibility"
+msgstr "Совместимость"
+
+msgid "Compatibilities"
+msgstr "Совместимости"
+
+msgid "diameter"
+msgstr "диаметр"
+
+msgid "e.g. DN100"
+msgstr "например DN100"
+
+# ─── Certificate ───
+msgid "Certificate"
+msgstr "Сертификат"
+
+msgid "Certificates"
+msgstr "Сертификаты"
+
+# ─── ComparisonRow ───
+msgid "Comparison row"
+msgstr "Строка сравнения"
+
+msgid "Comparison rows"
+msgstr "Строки сравнения"
+
+msgid "criterion"
+msgstr "критерий"
+
+msgid "traditional method"
+msgstr "традиционный метод"
+
+msgid "spires method"
+msgstr "метод SP!RES"
+
+# ─── Solution ───
+msgid "Solution"
+msgstr "Решение"
+
+msgid "Solutions"
+msgstr "Решения"
+
+msgid "full description"
+msgstr "полное описание"
+
+msgid "slug"
+msgstr "slug"
+
+msgid "economy image"
+msgstr "изображение Экономики"
+
+msgid "gallery image"
+msgstr "изображение галереи"
+
+msgid "advantages image"
+msgstr "изображение Преимуществ"
+
+msgid "economy title"
+msgstr "заголовок Экономики"
+
+msgid "economy description"
+msgstr "описание Экономики"
+
+msgid "advantages title"
+msgstr "заголовок Преимуществ"
+
+msgid "suitable title"
+msgstr "заголовок Кому подходит"
+
+# ─── SolutionAdvantage ───
+msgid "Solution advantage"
+msgstr "Преимущество решения"
+
+msgid "Solution advantages"
+msgstr "Преимущества решения"
+
+msgid "solution"
+msgstr "решение"
+
+# ─── MaterialCategory ───
+msgid "Material category"
+msgstr "Категория материалов"
+
+msgid "Material categories"
+msgstr "Категории материалов"
+
+msgid "name"
+msgstr "название"
+
+# ─── Material ───
+msgid "Material"
+msgstr "Материал"
+
+msgid "Materials"
+msgstr "Материалы"
+
+msgid "category"
+msgstr "категория"
+
+msgid "specifications"
+msgstr "характеристики"
+
+msgid "price"
+msgstr "цена"
+
+msgid "article number"
+msgstr "артикул"
+
+msgid "in stock"
+msgstr "в наличии"
+
+msgid "applications"
+msgstr "применение"
+
+# ─── Training ───
+msgid "Training"
+msgstr "Обучение"
+
+msgid "full content"
+msgstr "полное содержание"
+
+msgid "duration"
+msgstr "длительность"
+
+msgid "hero image"
+msgstr "изображение Hero"
+
+msgid "hero button text"
+msgstr "текст кнопки Hero"
+
+# ─── TrainingFormat ───
+msgid "Training format"
+msgstr "Формат обучения"
+
+msgid "Training formats"
+msgstr "Форматы обучения"
+
+msgid "training"
+msgstr "обучение"
+
+msgid "audience"
+msgstr "аудитория"
+
+msgid "Who this format is for"
+msgstr "Для кого этот формат"
+
+# ─── TrainingBenefit ───
+msgid "Training benefit"
+msgstr "Причина обучения"
+
+msgid "Training benefits"
+msgstr "Причины обучения"
+
+# ─── TrainingSupport ───
+msgid "Training support"
+msgstr "Поддержка обучения"
+
+msgid "Training supports"
+msgstr "Поддержка обучения"
+
+# ─── TrainingKeyOutcome ───
+msgid "Training key outcome"
+msgstr "Ключевой результат"
+
+msgid "Training key outcomes"
+msgstr "Ключевые результаты"
+
+msgid "text"
+msgstr "текст"
+
+# ─── Case ───
+msgid "Case"
+msgstr "Кейс"
+
+msgid "Cases"
+msgstr "Кейсы"
+
+msgid "client"
+msgstr "клиент"
+
+msgid "challenge"
+msgstr "задача"
+
+msgid "solution"
+msgstr "решение"
+
+msgid "results"
+msgstr "результаты"
+
+msgid "year"
+msgstr "год"
+
+msgid "show on home"
+msgstr "показывать на главной"
+
+msgid "Show on homepage"
+msgstr "Показывать на главной"
+
+msgid "key parameters"
+msgstr "ключевые параметры"
+
+msgid "problems"
+msgstr "проблемы"
+
+msgid "objectives"
+msgstr "цели"
+
+msgid "stages"
+msgstr "этапы"
+
+msgid "related cases"
+msgstr "похожие кейсы"
+
+# ─── CaseImage ───
+msgid "Case image"
+msgstr "Изображение кейса"
+
+msgid "Case images"
+msgstr "Изображения кейса"
+
+msgid "case"
+msgstr "кейс"
+
+# ─── CaseResultComparison ───
+msgid "Case result comparison"
+msgstr "Сравнение результатов"
+
+msgid "Case result comparisons"
+msgstr "Сравнения результатов"
+
+msgid "traditional value"
+msgstr "традиционное значение"
+
+msgid "spires value"
+msgstr "значение SP!RES"
+
+# ─── Article ───
+msgid "Article"
+msgstr "Статья"
+
+msgid "Articles"
+msgstr "Статьи"
+
+msgid "author"
+msgstr "автор"
+
+msgid "excerpt"
+msgstr "краткое описание"
+
+msgid "published at"
+msgstr "опубликовано"
+
+# ─── Review ───
+msgid "Review"
+msgstr "Отзыв"
+
+msgid "Reviews"
+msgstr "Отзывы"
+
+msgid "author name"
+msgstr "имя автора"
+
+msgid "author position"
+msgstr "должность автора"
+
+msgid "author company"
+msgstr "компания автора"
+
+msgid "rating"
+msgstr "рейтинг"
+
+msgid "date"
+msgstr "дата"
+
+# ─── FAQ ───
+msgid "FAQ"
+msgstr "FAQ"
+
+msgid "question"
+msgstr "вопрос"
+
+msgid "answer"
+msgstr "ответ"
+
+msgid "is active"
+msgstr "активно"
+
+# ─── Distributor ───
+msgid "Distributor"
+msgstr "Дистрибьютор"
+
+msgid "Distributors"
+msgstr "Дистрибьюторы"
+
+msgid "city"
+msgstr "город"
+
+# ─── ContactMessage ───
+msgid "Contact message"
+msgstr "Сообщение"
+
+msgid "Contact messages"
+msgstr "Сообщения"
+
+msgid "message"
+msgstr "сообщение"
+
+msgid "created at"
+msgstr "создано"
+
+msgid "is read"
+msgstr "прочитано"
+
+# ─── DifferenceFeature ───
+msgid "Difference feature"
+msgstr "Особенность"
+
+msgid "Difference features"
+msgstr "Особенности"
+
+msgid "is wide"
+msgstr "на всю ширину"
+
+# ─── TechnologyDifference ───
+msgid "Technology difference"
+msgstr "Технология отличий"
+
+msgid "Technology differences"
+msgstr "Технологии отличий"
+
+# ─── TechDifferenceBenefit ───
+msgid "Tech difference benefit"
+msgstr "Преимущество отличий"
+
+msgid "Tech difference benefits"
+msgstr "Преимущества отличий"
+
+# ─── ContactPhone ───
+msgid "Contact phone"
+msgstr "Контактный телефон"
+
+msgid "Contact phones"
+msgstr "Контактные телефоны"
+
+# ─── ContactEmail ───
+msgid "Contact email"
+msgstr "Контактный email"
+
+msgid "Contact emails"
+msgstr "Контактные email"
+
+# ─── PrivacyPolicy ───
+msgid "Privacy policy"
+msgstr "Политика конфиденциальности"
+
+# ─── Help texts ───
+msgid "Google Maps embed URL"
+msgstr "URL для встраивания Google Maps"

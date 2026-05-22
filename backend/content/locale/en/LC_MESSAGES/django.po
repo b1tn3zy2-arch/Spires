@@ -1,0 +1,361 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Spires Admin\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Welcome to Spires admin panel"
+msgstr "Welcome to Spires admin panel"
+
+msgid "Home"
+msgstr "Home"
+
+msgid "Site"
+msgstr "Site"
+
+msgid "API"
+msgstr "API"
+
+msgid "Media"
+msgstr "Media"
+
+msgid "Advantage"
+msgstr "Advantage"
+
+msgid "Technology"
+msgstr "Technology"
+
+msgid "Technology step"
+msgstr "Technology step"
+
+msgid "Operating condition"
+msgstr "Operating condition"
+
+msgid "Compatibility"
+msgstr "Compatibility"
+
+msgid "Certificate"
+msgstr "Certificate"
+
+msgid "Comparison row"
+msgstr "Comparison row"
+
+msgid "Solution"
+msgstr "Solution"
+
+msgid "Solution advantage"
+msgstr "Solution advantage"
+
+msgid "Material category"
+msgstr "Material category"
+
+msgid "Material"
+msgstr "Material"
+
+msgid "Training"
+msgstr "Training"
+
+msgid "Training format"
+msgstr "Training format"
+
+msgid "Training benefit"
+msgstr "Training benefit"
+
+msgid "Training support"
+msgstr "Training support"
+
+msgid "Case"
+msgstr "Case"
+
+msgid "Article"
+msgstr "Article"
+
+msgid "Distributor"
+msgstr "Distributor"
+
+msgid "FAQ"
+msgstr "FAQ"
+
+msgid "Review"
+msgstr "Review"
+
+msgid "Site content"
+msgstr "Site content"
+
+msgid "Site settings"
+msgstr "Site settings"
+
+msgid "Contact message"
+msgstr "Contact message"
+
+msgid "Company stat"
+msgstr "Company stat"
+
+msgid "title"
+msgstr "title"
+
+msgid "description"
+msgstr "description"
+
+msgid "short description"
+msgstr "short description"
+
+msgid "benefits"
+msgstr "benefits"
+
+msgid "image"
+msgstr "image"
+
+msgid "video url"
+msgstr "video url"
+
+msgid "order"
+msgstr "order"
+
+msgid "is published"
+msgstr "is published"
+
+msgid "technology"
+msgstr "technology"
+
+msgid "solution"
+msgstr "solution"
+
+msgid "icon"
+msgstr "icon"
+
+msgid "diameter"
+msgstr "diameter"
+
+msgid "criterion"
+msgstr "criterion"
+
+msgid "traditional method"
+msgstr "traditional method"
+
+msgid "spires method"
+msgstr "spires method"
+
+msgid "full description"
+msgstr "full description"
+
+msgid "slug"
+msgstr "slug"
+
+msgid "name"
+msgstr "name"
+
+msgid "category"
+msgstr "category"
+
+msgid "specifications"
+msgstr "specifications"
+
+msgid "price"
+msgstr "price"
+
+msgid "article number"
+msgstr "article number"
+
+msgid "in stock"
+msgstr "in stock"
+
+msgid "full content"
+msgstr "full content"
+
+msgid "duration"
+msgstr "duration"
+
+msgid "audience"
+msgstr "audience"
+
+msgid "client"
+msgstr "client"
+
+msgid "challenge"
+msgstr "challenge"
+
+msgid "results"
+msgstr "results"
+
+msgid "year"
+msgstr "year"
+
+msgid "show on home"
+msgstr "show on home"
+
+msgid "content"
+msgstr "content"
+
+msgid "excerpt"
+msgstr "excerpt"
+
+msgid "author"
+msgstr "author"
+
+msgid "published at"
+msgstr "published at"
+
+msgid "city"
+msgstr "city"
+
+msgid "question"
+msgstr "question"
+
+msgid "answer"
+msgstr "answer"
+
+msgid "is active"
+msgstr "is active"
+
+msgid "author name"
+msgstr "author name"
+
+msgid "author position"
+msgstr "author position"
+
+msgid "author company"
+msgstr "author company"
+
+msgid "text"
+msgstr "text"
+
+msgid "rating"
+msgstr "rating"
+
+msgid "date"
+msgstr "date"
+
+msgid "key"
+msgstr "key"
+
+msgid "updated at"
+msgstr "updated at"
+
+msgid "message"
+msgstr "message"
+
+msgid "created at"
+msgstr "created at"
+
+msgid "is read"
+msgstr "is read"
+
+msgid "site name"
+msgstr "site name"
+
+msgid "logo"
+msgstr "logo"
+
+msgid "favicon"
+msgstr "favicon"
+
+msgid "phone"
+msgstr "phone"
+
+msgid "email"
+msgstr "email"
+
+msgid "address"
+msgstr "address"
+
+msgid "google url"
+msgstr "google url"
+
+msgid "telegram url"
+msgstr "telegram url"
+
+msgid "whatsapp url"
+msgstr "whatsapp url"
+
+msgid "copyright text"
+msgstr "copyright text"
+
+msgid "hero title"
+msgstr "hero title"
+
+msgid "hero subtitle"
+msgstr "hero subtitle"
+
+msgid "hero button text"
+msgstr "hero button text"
+
+msgid "hero button link"
+msgstr "hero button link"
+
+msgid "hero image"
+msgstr "hero image"
+
+msgid "tech block title"
+msgstr "tech block title"
+
+msgid "tech block description"
+msgstr "tech block description"
+
+msgid "tech block video url"
+msgstr "tech block video url"
+
+msgid "tech block button text"
+msgstr "tech block button text"
+
+msgid "about title"
+msgstr "about title"
+
+msgid "about text"
+msgstr "about text"
+
+msgid "about image"
+msgstr "about image"
+
+msgid "solutions promo text"
+msgstr "solutions promo text"
+
+msgid "contacts address"
+msgstr "contacts address"
+
+msgid "contacts phone"
+msgstr "contacts phone"
+
+msgid "contacts email"
+msgstr "contacts email"
+
+msgid "contacts working hours"
+msgstr "contacts working hours"
+
+msgid "map embed url"
+msgstr "map embed url"
+
+msgid "meta title"
+msgstr "meta title"
+
+msgid "meta description"
+msgstr "meta description"
+
+msgid "label"
+msgstr "label"
+
+msgid "value"
+msgstr "value"
+
+msgid "One benefit per line"
+msgstr "One benefit per line"
+
+msgid "Emoji or class name"
+msgstr "Emoji or class name"
+
+msgid "e.g. DN100"
+msgstr "e.g. DN100"
+
+msgid "e.g. > 3,000 meters"
+msgstr "e.g. > 3,000 meters"
+
+msgid "Who this format is for"
+msgstr "Who this format is for"
+
+msgid "Google Maps embed URL"
+msgstr "Google Maps embed URL"
+
+msgid "Show on homepage"
+msgstr "Show on homepage"

@@ -1,0 +1,424 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Spires Admin\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Site settings"
+msgstr "Website-Einstellungen"
+
+msgid "Site content"
+msgstr "Website-Inhalt"
+
+msgid "Site contents"
+msgstr "Website-Inhalte"
+
+msgid "Advantages"
+msgstr "Vorteile"
+
+msgid "Company stats"
+msgstr "Unternehmensstatistiken"
+
+msgid "Technologies"
+msgstr "Technologien"
+
+msgid "Operating conditions"
+msgstr "Betriebsbedingungen"
+
+msgid "Compatibilities"
+msgstr "Kompatibilitäten"
+
+msgid "Certificates"
+msgstr "Zertifikate"
+
+msgid "Comparison rows"
+msgstr "Vergleichszeilen"
+
+msgid "Solutions"
+msgstr "Lösungen"
+
+msgid "Material categories"
+msgstr "Materialkategorien"
+
+msgid "Materials"
+msgstr "Materialien"
+
+msgid "Training"
+msgstr "Schulung"
+
+msgid "Cases"
+msgstr "Referenzen"
+
+msgid "Articles"
+msgstr "Artikel"
+
+msgid "Reviews"
+msgstr "Bewertungen"
+
+msgid "FAQ"
+msgstr "FAQ"
+
+msgid "Distributors"
+msgstr "Vertriebspartner"
+
+msgid "Contact messages"
+msgstr "Kontaktnachrichten"
+
+msgid "Contact message"
+msgstr "Kontaktnachricht"
+
+msgid "site name"
+msgstr "Seitenname"
+
+msgid "logo"
+msgstr "Logo"
+
+msgid "favicon"
+msgstr "Favicon"
+
+msgid "phone"
+msgstr "Telefon"
+
+msgid "email"
+msgstr "E-Mail"
+
+msgid "address"
+msgstr "Adresse"
+
+msgid "google url"
+msgstr "Google-URL"
+
+msgid "telegram url"
+msgstr "Telegram-URL"
+
+msgid "whatsapp url"
+msgstr "WhatsApp-URL"
+
+msgid "copyright text"
+msgstr "Copyright-Text"
+
+msgid "hero title"
+msgstr "Hero-Titel"
+
+msgid "hero subtitle"
+msgstr "Hero-Untertitel"
+
+msgid "hero button text"
+msgstr "Hero-Button-Text"
+
+msgid "hero button link"
+msgstr "Hero-Button-Link"
+
+msgid "hero image"
+msgstr "Hero-Bild"
+
+msgid "tech block title"
+msgstr "Technologie-Block-Titel"
+
+msgid "tech block description"
+msgstr "Technologie-Block-Beschreibung"
+
+msgid "tech block video url"
+msgstr "Technologie-Block-Video-URL"
+
+msgid "tech block button text"
+msgstr "Technologie-Block-Button-Text"
+
+msgid "about title"
+msgstr "Über-Titel"
+
+msgid "about text"
+msgstr "Über-Text"
+
+msgid "about image"
+msgstr "Über-Bild"
+
+msgid "title"
+msgstr "Titel"
+
+msgid "description"
+msgstr "Beschreibung"
+
+msgid "order"
+msgstr "Reihenfolge"
+
+msgid "is published"
+msgstr "veröffentlicht"
+
+msgid "is active"
+msgstr "aktiv"
+
+msgid "image"
+msgstr "Bild"
+
+msgid "key"
+msgstr "Schlüssel"
+
+msgid "content"
+msgstr "Inhalt"
+
+msgid "updated at"
+msgstr "aktualisiert am"
+
+msgid "Welcome to Spires admin panel"
+msgstr "Willkommen im Spires-Administrationsbereich"
+
+msgid "Home"
+msgstr "Startseite"
+
+msgid "Site"
+msgstr "Website"
+
+msgid "API"
+msgstr "API"
+
+msgid "Media"
+msgstr "Medien"
+
+msgid "name"
+msgstr "Name"
+
+msgid "category"
+msgstr "Kategorie"
+
+msgid "price"
+msgstr "Preis"
+
+msgid "article number"
+msgstr "Artikelnummer"
+
+msgid "in stock"
+msgstr "auf Lager"
+
+msgid "slug"
+msgstr "Slug"
+
+msgid "show on home"
+msgstr "auf Startseite zeigen"
+
+msgid "year"
+msgstr "Jahr"
+
+msgid "client"
+msgstr "Kunde"
+
+msgid "author"
+msgstr "Autor"
+
+msgid "rating"
+msgstr "Bewertung"
+
+msgid "date"
+msgstr "Datum"
+
+msgid "question"
+msgstr "Frage"
+
+msgid "answer"
+msgstr "Antwort"
+
+msgid "value"
+msgstr "Wert"
+
+msgid "label"
+msgstr "Bezeichnung"
+
+msgid "diameter"
+msgstr "Durchmesser"
+
+msgid "criterion"
+msgstr "Kriterium"
+
+msgid "traditional method"
+msgstr "traditionelle Methode"
+
+msgid "spires method"
+msgstr "SPIRES-Methode"
+
+msgid "full description"
+msgstr "vollständige Beschreibung"
+
+msgid "benefits"
+msgstr "Vorteile"
+
+msgid "short description"
+msgstr "Kurzbeschreibung"
+
+msgid "full content"
+msgstr "vollständiger Inhalt"
+
+msgid "duration"
+msgstr "Dauer"
+
+msgid "audience"
+msgstr "Zielgruppe"
+
+msgid "icon"
+msgstr "Symbol"
+
+msgid "city"
+msgstr "Stadt"
+
+msgid "message"
+msgstr "Nachricht"
+
+msgid "created at"
+msgstr "erstellt am"
+
+msgid "is read"
+msgstr "gelesen"
+
+msgid "specifications"
+msgstr "Spezifikationen"
+
+msgid "video url"
+msgstr "Video-URL"
+
+msgid "excerpt"
+msgstr "Auszug"
+
+msgid "published at"
+msgstr "veröffentlicht am"
+
+msgid "author name"
+msgstr "Autorname"
+
+msgid "author position"
+msgstr "Position des Autors"
+
+msgid "author company"
+msgstr "Firma des Autors"
+
+msgid "solutions promo text"
+msgstr "Lösungen-Werbetext"
+
+msgid "contacts address"
+msgstr "Kontaktadresse"
+
+msgid "contacts phone"
+msgstr "Kontakttelefon"
+
+msgid "contacts email"
+msgstr "Kontakt-E-Mail"
+
+msgid "contacts working hours"
+msgstr "Geschäftszeiten"
+
+msgid "map embed url"
+msgstr "Karten-Embed-URL"
+
+msgid "meta title"
+msgstr "Meta-Titel"
+
+msgid "meta description"
+msgstr "Meta-Beschreibung"
+
+msgid "challenge"
+msgstr "Herausforderung"
+
+msgid "solution"
+msgstr "Lösung"
+
+msgid "results"
+msgstr "Ergebnisse"
+
+msgid "technology"
+msgstr "Technologie"
+
+msgid "One benefit per line"
+msgstr "Ein Vorteil pro Zeile"
+
+msgid "Who this format is for"
+msgstr "Für wen dieses Format geeignet ist"
+
+msgid "Google Maps embed URL"
+msgstr "Google Maps Embed-URL"
+
+msgid "e.g. DN100"
+msgstr "z.B. DN100"
+
+msgid "e.g. > 3,000 meters"
+msgstr "z.B. > 3.000 Meter"
+
+msgid "Emoji or class name"
+msgstr "Emoji oder Klassenname"
+
+msgid "Show on homepage"
+msgstr "Auf Startseite anzeigen"
+
+msgid "Advantage"
+msgstr "Vorteil"
+
+msgid "Technology"
+msgstr "Technologie"
+
+msgid "Technology step"
+msgstr "Technologieschritt"
+
+msgid "Technology steps"
+msgstr "Technologieschritte"
+
+msgid "Operating condition"
+msgstr "Betriebsbedingung"
+
+msgid "Compatibility"
+msgstr "Kompatibilität"
+
+msgid "Certificate"
+msgstr "Zertifikat"
+
+msgid "Comparison row"
+msgstr "Vergleichszeile"
+
+msgid "Solution"
+msgstr "Lösung"
+
+msgid "Solution advantage"
+msgstr "Lösungsvorteil"
+
+msgid "Solution advantages"
+msgstr "Lösungsvorteile"
+
+msgid "Material category"
+msgstr "Materialkategorie"
+
+msgid "Material"
+msgstr "Material"
+
+msgid "Training format"
+msgstr "Schulungsformat"
+
+msgid "Training formats"
+msgstr "Schulungsformate"
+
+msgid "Training benefit"
+msgstr "Schulungsvorteil"
+
+msgid "Training benefits"
+msgstr "Schulungsvorteile"
+
+msgid "Training support"
+msgstr "Schulungsunterstützung"
+
+msgid "Training supports"
+msgstr "Schulungsunterstützungen"
+
+msgid "Case"
+msgstr "Referenz"
+
+msgid "Article"
+msgstr "Artikel"
+
+msgid "Distributor"
+msgstr "Vertriebspartner"
+
+msgid "Review"
+msgstr "Bewertung"
+
+msgid "Company stat"
+msgstr "Unternehmensstatistik"
+
+msgid "text"
+msgstr "Text"

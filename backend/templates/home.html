@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spires — инновационные технологии</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Inter', system-ui, sans-serif;
+            background: linear-gradient(135deg, #003E60 0%, #001a2e 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #FFFEFD;
+        }
+        .overlay {
+            position: fixed;
+            inset: 0;
+            background: radial-gradient(ellipse at 30% 50%, rgba(253,157,0,0.15) 0%, transparent 60%);
+            pointer-events: none;
+        }
+        .container {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+            max-width: 720px;
+            padding: 40px 32px;
+        }
+        .logo {
+            font-family: 'Bebas Neue Cyrillic', 'Arial Narrow', sans-serif;
+            font-size: 96px;
+            font-weight: 400;
+            line-height: 1;
+            text-transform: uppercase;
+            letter-spacing: 6px;
+            margin-bottom: 12px;
+        }
+        .logo span { color: #FD9D00; }
+        .subtitle {
+            font-size: 20px;
+            font-weight: 400;
+            color: rgba(255,254,253,0.7);
+            margin-bottom: 48px;
+            line-height: 1.4;
+        }
+        .links {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        .link-card {
+            display: block;
+            width: 200px;
+            padding: 28px 20px;
+            border-radius: 16px;
+            text-decoration: none;
+            color: #000508;
+            font-weight: 600;
+            font-size: 16px;
+            transition: transform 0.25s, box-shadow 0.25s;
+        }
+        .link-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 32px rgba(0,0,0,0.3);
+        }
+        .link-card .icon {
+            font-size: 36px;
+            margin-bottom: 10px;
+            display: block;
+        }
+        .link-card .label {
+            font-size: 15px;
+            font-weight: 500;
+            opacity: 0.8;
+            margin-top: 4px;
+        }
+        .card-admin { background: #FD9D00; }
+        .card-api  { background: #DCEDFF; }
+        .card-media{ background: #EBEFF2; }
+        .footer {
+            margin-top: 48px;
+            font-size: 13px;
+            color: rgba(255,254,253,0.4);
+        }
+    </style>
+</head>
+<body>
+    <div class="overlay"></div>
+    <div class="container">
+        <div class="logo">Sp<span>!</span>res</div>
+        <p class="subtitle">Инновационная технология санации канализационных систем,<br>меняющая правила игры</p>
+        <div class="links">
+            <a href="/admin/" class="link-card card-admin">
+                <span class="icon">⚙️</span>
+                <div>Админ-панель</div>
+                <div class="label">admin / admin123</div>
+            </a>
+            <a href="/api/v1/" class="link-card card-api">
+                <span class="icon">🔌</span>
+                <div>API v1</div>
+                <div class="label">REST API endpoints</div>
+            </a>
+            <a href="/media/" class="link-card card-media">
+                <span class="icon">🖼️</span>
+                <div>Media</div>
+                <div class="label">Загруженные файлы</div>
+            </a>
+        </div>
+        <div class="footer">© 2026 Spires. Все права защищены.</div>
+    </div>
+</body>
+</html>

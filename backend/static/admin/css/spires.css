@@ -1,0 +1,158 @@
+/* Spires Admin Theme */
+:root {
+  --spires-primary: #FD9D00;
+  --spires-primary-hover: #e68a00;
+  --spires-dark: #003E60;
+  --spires-text: #000508;
+  --spires-light: #EBEFF2;
+  --spires-card: #DCEDFF;
+  --spires-gray: #99A3AA;
+  --spires-white: #FFFEFD;
+  --font-heading: 'Bebas Neue Cyrillic', 'Arial Narrow', sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --radius: 10px;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+body, .jazzmin-wrapper, .content-wrapper, .main-sidebar, .navbar {
+  font-family: var(--font-body) !important;
+}
+
+/* ModelTranslation tabs */
+.mt-tabs, .nav-tabs {
+  border-bottom: 2px solid var(--spires-primary) !important;
+  margin-bottom: 15px !important;
+}
+.mt-tabs .nav-link, .nav-tabs .nav-link {
+  color: var(--spires-text) !important;
+  border-radius: var(--radius) var(--radius) 0 0 !important;
+  font-weight: 500 !important;
+  padding: 8px 16px !important;
+  margin-right: 4px !important;
+  transition: all 0.2s;
+}
+.mt-tabs .nav-link.active, .nav-tabs .nav-link.active {
+  background: var(--spires-primary) !important;
+  color: #fff !important;
+  border-color: var(--spires-primary) !important;
+}
+.mt-tabs .nav-link:hover:not(.active), .nav-tabs .nav-link:hover:not(.active) {
+  background: var(--spires-card) !important;
+  color: var(--spires-dark) !important;
+}
+
+/* Navbar */
+.navbar-dark {
+  background: linear-gradient(90deg, var(--spires-dark) 0%, #002440 100%) !important;
+  border-bottom: 3px solid var(--spires-primary) !important;
+}
+.navbar-dark .navbar-brand {
+  font-family: var(--font-heading) !important;
+  font-size: 22px !important;
+  text-transform: uppercase !important;
+  letter-spacing: 2px !important;
+  color: var(--spires-white) !important;
+}
+
+/* Sidebar */
+.main-sidebar.sidebar-dark-primary {
+  background: #1a1a2e !important;
+}
+.main-sidebar .brand-link {
+  background: var(--spires-dark) !important;
+  border-bottom: 2px solid var(--spires-primary) !important;
+}
+.main-sidebar .nav-sidebar .nav-link {
+  color: rgba(255,255,255,0.8) !important;
+  border-radius: 6px !important;
+  margin: 2px 8px !important;
+  padding: 8px 12px !important;
+  font-weight: 500 !important;
+  transition: all 0.2s ease;
+}
+.main-sidebar .nav-sidebar .nav-link:hover {
+  background: rgba(253,157,0,0.2) !important;
+  color: var(--spires-primary) !important;
+}
+.main-sidebar .nav-sidebar .nav-link.active {
+  background: var(--spires-primary) !important;
+  color: #fff !important;
+  font-weight: 600 !important;
+}
+
+/* Content header */
+.content-header h1 {
+  font-family: var(--font-heading) !important;
+  font-size: 28px !important;
+  text-transform: uppercase;
+  color: var(--spires-dark) !important;
+}
+
+/* Cards */
+.card {
+  border-radius: var(--radius) !important;
+  border: 1px solid var(--spires-light) !important;
+}
+.card-header {
+  background: var(--spires-light) !important;
+  border-radius: var(--radius) var(--radius) 0 0 !important;
+}
+.card-primary.card-outline {
+  border-top: 3px solid var(--spires-primary) !important;
+}
+
+/* Buttons */
+.btn-warning, .btn-primary {
+  background: var(--spires-primary) !important;
+  border-color: var(--spires-primary) !important;
+  color: #fff !important;
+  border-radius: var(--radius) !important;
+  font-weight: 600 !important;
+  transition: all 0.2s;
+}
+.btn-warning:hover, .btn-primary:hover {
+  background: var(--spires-primary-hover) !important;
+  filter: brightness(1.1);
+}
+
+/* Tables */
+.table th {
+  background: var(--spires-dark) !important;
+  color: #fff !important;
+  font-weight: 600 !important;
+  text-transform: uppercase;
+  font-size: 12px !important;
+  letter-spacing: 0.5px;
+}
+.table-striped tbody tr:nth-of-type(odd) {
+  background: #f8f9fa !important;
+}
+
+/* Form controls */
+.form-control {
+  border-radius: var(--radius) !important;
+  border-color: var(--spires-light) !important;
+}
+.form-control:focus {
+  border-color: var(--spires-primary) !important;
+  box-shadow: 0 0 0 2px rgba(253,157,0,0.2) !important;
+}
+
+/* Login page */
+.login-page {
+  background: linear-gradient(135deg, var(--spires-dark) 0%, #001a2e 100%) !important;
+}
+.login-logo a {
+  font-family: var(--font-heading) !important;
+  color: #fff !important;
+  font-size: 48px !important;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--spires-light); }
+::-webkit-scrollbar-thumb { background: var(--spires-gray); border-radius: 4px; }
+

@@ -1,0 +1,23 @@
+# === Core ===
+Django==5.1.15
+djangorestframework==3.17.1
+Pillow==12.2.0
+whitenoise==6.8.1
+python-dotenv==1.0.1
+
+# === Admin ===
+django-jazzmin==3.0.1
+django-ckeditor==6.7.2
+django-admin-sortable2==2.3.1
+django-cleanup==8.0.0
+
+# === API ===
+django-cors-headers==4.9.0
+django-filter               # фильтрация API (опционально)
+
+# === Translation ===
+polib                        # компиляция .po -> .mo
+django-modeltranslation     # мультиязычные модели
+
+# === API Docs ===
+drf-spectacular             # OpenAPI документация
